@@ -375,7 +375,7 @@ header .topo-cta{display:none}
 .card-corpo{position:relative;padding:30px 26px 28px;display:flex;flex-direction:column;flex:1}
 .card-corpo::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--champ),var(--ambar))}
 .card--rec{box-shadow:0 0 0 1px var(--champ),0 30px 60px -26px rgba(140,110,80,.5)}
-.selo{position:absolute;top:14px;left:14px;z-index:2;margin:0;background:var(--carvao);color:var(--champ);font:600 .64rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 14px}
+.selo{position:static;display:block;text-align:center;margin:0;background:var(--carvao);color:var(--champ);font:600 .64rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 14px}
 .selo--claro{background:var(--marfim);color:var(--ambar-esc)}
 .num{position:absolute;right:22px;top:16px;font:300 3.2rem/1 var(--serif);color:var(--champ-md)}
 .cat{font:600 .7rem/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin-bottom:8px}
@@ -692,7 +692,7 @@ footer details p{margin-top:10px;font-size:.88rem}
       </article>
 
       <article class="card card--rec" id="transformacao-essencial">
-        <figure class="card-foto"><p class="selo">Por onde eu recomendo começar</p><img src="img/v3-card-essencial.jpg" alt="Priscila Rabelo montando looks completos sobre uma cama" width="900" height="600" loading="lazy"></figure>
+        <p class="selo">Por onde eu recomendo começar</p><figure class="card-foto"><img src="img/v3-card-essencial.jpg" alt="Priscila Rabelo montando looks completos sobre uma cama" width="900" height="600" loading="lazy"></figure>
         <div class="card-corpo"><span class="num" aria-hidden="true">02</span>
         
         <p class="cat">Closet &amp; Estilo</p>
@@ -708,7 +708,7 @@ footer details p{margin-top:10px;font-size:.88rem}
       </article>
 
       <article class="card" id="imagem-de-impacto">
-        <figure class="card-foto"><p class="selo selo--claro">A mais completa</p><img src="img/v3-card-impacto.jpg" alt="Priscila Rabelo em um closet organizado, de blazer marfim" width="900" height="600" loading="lazy"></figure>
+        <p class="selo selo--claro">A mais completa</p><figure class="card-foto"><img src="img/v3-card-impacto.jpg" alt="Priscila Rabelo em um closet organizado, de blazer marfim" width="900" height="600" loading="lazy"></figure>
         <div class="card-corpo"><span class="num" aria-hidden="true">03</span>
         
         <p class="cat">Imagem Completa</p>
