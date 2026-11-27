@@ -240,7 +240,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--marfim);color:var(--texto);font:400 17px/1.7 var(--sans);overflow-x:hidden;padding-bottom:82px;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--marfim);color:var(--texto);font:400 17px/1.7 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--ambar-esc)}
 h1,h2,h3{font-family:var(--serif);color:var(--carvao);font-weight:400;line-height:1.08;margin:0 0 .45em;text-wrap:balance}
@@ -463,14 +463,7 @@ footer summary{font:600 .9rem var(--sans);padding:0;color:var(--carvao)}
 footer summary::after{display:none}
 footer details p{margin-top:10px;font-size:.88rem}
 .copy{font-size:.8rem}
-/* barra fixa (celular) */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:12px var(--g) calc(12px + env(safe-area-inset-bottom));background:rgba(26,24,22,.95);backdrop-filter:blur(10px)}
-.barra .btn{min-height:50px;padding:12px 14px}
-.barra .btn--claro{flex:1}
-.barra .btn--wa{background:transparent;border:1px solid var(--champ-md);color:var(--champ);width:54px;padding:0}
 @media (min-width:760px){
-  body{padding-bottom:0}
-  .barra{display:none}
   header nav{display:flex}
   header .topo-cta{display:inline-flex;min-height:42px;padding:10px 20px;font-size:.7rem}
   section{padding:110px 0}
@@ -932,12 +925,6 @@ section.destino{padding-bottom:40px}section.faq{padding-top:48px}
   </div>
 </footer>
 
-<nav class="barra" aria-label="Agendar">
-  <a class="btn btn--claro" href="https://tally.so/r/LDpboz?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=barra">Começar pelo formulário</a>
-  <a class="btn btn--wa" href="https://wa.me/5531997892435?text=Ol%C3%A1%2C%20Priscila%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20consultoria%20de%20imagem." rel="noopener" aria-label="Falar no WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
-  </a>
-</nav>
 
 <script>
 /* abre sempre no topo, mesmo com #secao no link */
